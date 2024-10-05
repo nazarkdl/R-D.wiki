@@ -1,4 +1,4 @@
-# tieBreaker
+# TieBreaker
 
 *Take the guesswork out of group dining decisions.*
 
