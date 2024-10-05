@@ -1,6 +1,6 @@
 # tieBreaker
 
-*Brief one-sentence tagline describing your project.*
+*Take the guesswork out of group dining decisions.*
 
 ## Table of Contents
 - [Overview](#overview)
