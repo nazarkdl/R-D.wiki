@@ -8,6 +8,7 @@
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [API Documentation](#api-documentation)
+- [User Personas](User-Personas)
 - [License](#license)
 - [Changelog](#changelog)
 
