@@ -44,8 +44,7 @@ Step-by-step instructions on how to install the project.
 ## Usage
 How to use the project.
 
-## Contributing
-How to contribute to the project.
+
 
 ## API Documentation
 Details about your API if applicable.
