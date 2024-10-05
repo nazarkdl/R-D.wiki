@@ -1,7 +1,4 @@
-**# Tiebreaker**
-
-
-# Project Name
+# tieBreaker
 
 *Brief one-sentence tagline describing your project.*
 
