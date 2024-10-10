@@ -16,9 +16,18 @@ Personas help us understand the different types of users who will benefit from *
 - Prefers trendy restaurants that offer a wide variety of cuisine options.
 - Needs to consider friends’ dietary restrictions (e.g., vegan, gluten-free).
 
-### Challenges:
+### Needs:
+- ...
+
+### Touchpoints:
+- ...
+
+### Pain points:
 - Finds it hard to agree on a restaurant that satisfies everyone’s tastes.
 - Dislikes wasting time scrolling through endless restaurant reviews.
+
+### Behaviour:
+- ...
 
 ### How Tiebreaker Helps:
 - **Saves time**: Provides group restaurant suggestions that match everyone's preferences.
