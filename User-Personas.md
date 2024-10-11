@@ -39,7 +39,27 @@ Personas help us understand the different types of users who will benefit from *
 ### Behaviour:
 - Always collaborating with and contacting people
 - Always tries to avoid conflicts between colleagues.
-- Frustated
+- Frustrated by inefficient, time-consuming processes.
+- Pride when team thanks him for his great management skills.
+
+### Day in the Life:
+9:00 AM – Morning Priorities
+The team manager starts the day with a packed schedule, balancing project deadlines, meetings, and administrative tasks. They know they need to plan a team dinner this week but dread the hassle of coordinating everyone's preferences.
+
+10:00 AM – Initial Team Discussion
+During the team meeting, they propose the idea of a team dinner. Instantly, conflicting preferences emerge—some want Italian, others prefer sushi, and a few have dietary restrictions. The manager notes everyone’s input, realizing that finding a restaurant to satisfy everyone will take much more time than expected.
+
+11:00 AM – Email Chaos Begins
+The manager sends out an email to gather more specific details about each team member’s dining preferences. Replies trickle in at different times, creating a tangled thread of conflicting suggestions and price constraints. The process feels unorganized and inefficient.
+
+2:00 PM – Decision Paralysis
+After sorting through all the input, the manager tries to narrow down a list of potential restaurants. They get bogged down in the details, unsure how to balance everyone’s needs fairly. A simple dinner plan is now turning into a frustrating and time-consuming task.
+
+4:00 PM – Team Frustration
+A follow-up discussion reveals that some team members are unhappy with the suggested choices, leading to more back-and-forth emails and debates. The manager realizes they're caught in a loop of endless compromises without a clear solution.
+
+6:00 PM – Wasted Time and Energy
+By the end of the day, the team dinner is still unresolved. The manager feels drained and frustrated, knowing that this back-and-forth has taken valuable time away from their core responsibilities. They wish there was a smarter way to make these decisions quickly and fairly.
 
 ### How Tiebreaker Helps:
 - **Saves time**: Provides group restaurant suggestions that match everyone's preferences.
