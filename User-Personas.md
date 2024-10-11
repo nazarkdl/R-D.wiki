@@ -39,6 +39,7 @@ Personas help us understand the different types of users who will benefit from *
 ### Behaviour:
 - Always collaborating with and contacting people
 - Always tries to avoid conflicts between colleagues.
+- Frustated
 
 ### How Tiebreaker Helps:
 - **Saves time**: Provides group restaurant suggestions that match everyone's preferences.
