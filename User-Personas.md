@@ -4,7 +4,7 @@ Personas help us understand the different types of users who will benefit from *
 
 ---
 
-## Persona 1: Rami
+## Persona: Rami
 
 ### Demographics:
 - **Age**: 27
