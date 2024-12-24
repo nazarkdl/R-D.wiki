@@ -1,57 +1,135 @@
-# TieBreaker
-
-*Take the guesswork out of group dining decisions.*
-
-## Table of Contents
-- [Overview](#overview)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [API Documentation](#api-documentation)
-- [User Personas](User-Personas)
-- [License](#license)
-- [Changelog](#changelog)
+# Tiebreaker - GitHub Wiki
 
 ---
 
 ## Overview
+**App Name:** Tiebreaker  
+**Tagline:** Don't know where to eat? Let Tiebreaker decide.  
 
-Tiebreaker is an AI-powered SaaS application designed to make group dining decisions simple and data-driven. Planning a group dinner often leads to frustration due to everyone’s different tastes, but Tiebreaker eliminates the endless back-and-forths by offering smart, collaborative restaurant suggestions.
+**Description:**  
+Whenever you're out with a group of friends, you probably face the problem of not knowing where to eat. You keep going back and forth and never end up deciding properly. Tiebreaker solves that by giving you the best restaurant in the area for your specific group. You create a group, the other members join, each of you set your specific preferences, and with its filtering algorithm, it gives you the best matching restaurant taking in all the answers given by all individuals.
 
-Each user creates an account and completes a short survey capturing preferences such as cuisine types, price ranges, dietary restrictions, and even ambiance preferences. When planning a group outing, the app uses a collaborative filtering algorithm to evaluate the group’s collective preferences and suggest restaurant options that offer the best compromise for all members.
+**Key Features:**  
+- Group Creation and Inviting Members Through a Group Code  
+- Full User Authentication and User Profile Customization  
+- Cuisine, Atmosphere, Vibe, Budget, Alcohol, Entertainment, Dessert Quiz Questions  
+- Roulette Animations  
+- Badges that motivate users in regards to gamification  
 
-By integrating with real-time restaurant APIs like Yelp or Google Places, Tiebreaker provides up-to-date information on menus, pricing, location, and ratings, ensuring that the group’s final decision is not only personalized but also based on real-time data. The result? A list of restaurant options that optimizes satisfaction for the whole group, making dining decisions both fair and enjoyable.
+**Target Audience:**  
+Anyone who goes out with friends for dining and experiences the frustration of struggling to decide where to dine.  
 
-## Key Features:
-
-- **Personalized Preferences**: Each user’s preferences—cuisine, price range, dietary restrictions—are stored and dynamically updated.
-- **Collaborative Filtering**: Uses AI to suggest restaurants based on the entire group’s preferences, balancing everyone’s input.
-- **Real-Time Data Integration**: Pulls data from APIs like Yelp or Google Places to offer updated restaurant info, including ratings, pricing, and location.
-- **Satisfaction Optimizer**: The app’s algorithm ensures that the suggested restaurant options offer the best compromise, reducing friction among group members.
-
----
-
-## Why Use **Tiebreaker**:
-
-- **No More Indecision**: Eliminate the frustrating back-and-forth of group decision-making.
-- **Smart, Data-Driven Suggestions**: The app combines group preferences with real-time data for optimal restaurant choices.
-- **Inclusive Dining Experience**: Takes everyone’s preferences into account to ensure a fair and satisfying choice for the entire group.
+*Screenshot: (Add homepage/dashboard screenshot)*  
 
 ---
 
-## Installation
-Step-by-step instructions on how to install the project.
+## Getting Started
+**Sign Up Process:**  
+1. Open the landing page and click on the "Get Started" button.  
+2. This redirects to the Sign-Up page.  
+3. Input your email and password.  
+4. Receive a verification code in your email and verify your account.  
+5. You're in!  
 
-## Usage
-How to use the project.
+**Log In Process:**  
+1. Click on the "Already Have an Account? Sign In" button.  
+2. Enter your email and password.  
+3. Access your account.  
 
+**System Requirements:**  
+- OS: Compatible with most operating systems.  
+- Platform: Mobile responsive design, but can also be accessed on desktops.  
+- Browser: Runs exclusively on browsers for now.  
 
+*Screenshot: (Add sign-up/sign-in flow screenshot)*  
 
-## API Documentation
-Details about your API if applicable.
+---
 
-## License
-Information about the project’s license.
+## Features
+### Group Creation and Joining
+- Create a group as a leader and invite members through a group code.  
+- Group members can join by entering the group code.  
 
-## Changelog
-Information about project updates and version changes.
+### Personalized Quiz and Preferences
+- Quiz covers preferences like cuisine, vibe, atmosphere, budget, and more.  
+- Results from each member are aggregated to find the best restaurant match.  
+
+### Gamification with Badges
+- Users receive badges for engagement and completing group activities.  
+
+### Roulette Animation for Results
+- Fun roulette animations display the selected restaurant, enhancing user engagement.  
+
+*Screenshot: (Add screenshots of group creation, quiz, and roulette animation)*  
+
+---
+
+## How It Works
+### As a Group Leader
+1. Open Tiebreaker and sign in or sign up.  
+2. Create a group and copy the group code.  
+3. Share the code with friends.  
+4. Press "Make Your Choices" to take the preference quiz.  
+5. Wait for group members to complete their quizzes.  
+6. Press "Generate" to find the best-matching restaurant.  
+7. View restaurant details, including website, number, directions, and photos.  
+
+### As a Group Member
+1. Open Tiebreaker and sign in or sign up.  
+2. Join a group by entering the group code.  
+3. Complete the preference quiz.  
+4. Wait for the leader to generate the restaurant.  
+5. View the selected restaurant.  
+
+*Screenshot: (Add screenshots of group leader and member flows)*  
+
+---
+
+## Pricing
+- **Completely free for users** at the moment.  
+- Future plans include charging restaurants for sponsorship and promotions.  
+
+---
+
+## API Documentation and Technical Stack
+- **Frontend:** React + Shadcn component library.  
+- **Backend:** Node.js  
+- **Database and Auth:** Supabase  
+- **Deployment:** Vercel (2 environments)  
+- **Monitoring:** Amplitude  
+- **Restaurant Data API:** Google API integration to fetch restaurant details.  
+- **CI Pipeline:** GitHub Actions  
+
+**Bug Reporting:**  
+- Use the integrated Intercom setup available within the app.  
+
+---
+
+## Troubleshooting and FAQs
+- **Common Errors:**  
+  - Verification email not received? Check spam or request a new code.  
+  - Group code invalid? Ensure the code is correctly copied.  
+- **How to Report Bugs:** Through the Intercom feature available within the app.  
+
+---
+
+## Contribution
+Currently, external contributions are **not available**.  
+
+---
+
+## About
+We are the Tiebreaker Team, participating in the R&D course at KU Leuven Group T, during our Master's year in Electronics and ICT Engineering. Our goal was to build a SaaS application from the ground up.
+
+**Team Members:**  
+- **Nazar:** Team Leader + UX Designer  
+- **Fadi:** Frontend Developer  
+- **Dele:** Frontend Developer  
+- **Adelin:** Backend Developer  
+- **Ezzi:** Backend Developer  
+- **Jas:** Testing and Extra Functionality  
+
+*Screenshot: (Add team photo)*  
+
+---
+
