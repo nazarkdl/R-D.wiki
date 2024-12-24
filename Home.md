@@ -19,11 +19,8 @@ Whenever you're out with a group of friends, you probably face the problem of no
 **Target Audience:**  
 Anyone who goes out with friends for dining and experiences the frustration of struggling to decide where to dine.  
 
-*Screenshot: (Add homepage/dashboard screenshot)*  
-![IMG_8102](https://github.com/user-attachments/assets/e621b59d-db26-4f29-bd75-0d466d3a87ef)
-![IMG_8102](https://github.com/user-attachments/assets/cb67dc7a-7d53-4da8-bebb-a2458e1cc380)
-
-
+![IMG_8102](https://github.com/user-attachments/assets/2402ddde-da0e-43c0-bf56-f9ca41878805)
+![IMG_8095](https://github.com/user-attachments/assets/86875b4b-de51-477b-a54c-afc7825561ee)
 
 ---
 
@@ -46,7 +43,9 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 - Platform: Mobile responsive design, but can also be accessed on desktops.  
 - Browser: Runs exclusively on browsers for now.  
 
-*Screenshot: (Add sign-up/sign-in flow screenshot)*  
+![IMG_8093](https://github.com/user-attachments/assets/f6d8a19b-ac7c-448a-bc53-a6acd88cc93f)
+![IMG_8094](https://github.com/user-attachments/assets/427ccfa5-5306-4fe0-82e1-52b6ef7a6391)
+
 
 ---
 
@@ -65,9 +64,9 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 ### Roulette Animation for Results
 - Fun roulette animations display the selected restaurant, enhancing user engagement.  
 
-*Scre
-
-enshot: (Add screenshots of group creation, quiz, and roulette animation)*  
+![IMG_8097](https://github.com/user-attachments/assets/1fdad170-ac8b-4dcb-ad82-f4c050f00501)
+![IMG_8098](https://github.com/user-attachments/assets/91f1736f-1203-4446-bc57-3b3effea6f58)
+![IMG_8105](https://github.com/user-attachments/assets/94cc57b1-9f57-4a4f-9f98-16aede285413)
 
 ---
 
