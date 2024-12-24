@@ -20,8 +20,11 @@ Whenever you're out with a group of friends, you probably face the problem of no
 Anyone who goes out with friends for dining and experiences the frustration of struggling to decide where to dine.  
 
 *Screenshot: (Add homepage/dashboard screenshot)*  
+![LandingPage](https://github.com/user-attachments/assets/0456a4cb-956a-457e-b536-d624662da548)
+![HomePage](https://github.com/user-attachments/assets/89083117-0fbb-425a-8b86-5019939a5bc9)
 
 ---
+
 
 ## Getting Started
 **Sign Up Process:**  
@@ -60,7 +63,9 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 ### Roulette Animation for Results
 - Fun roulette animations display the selected restaurant, enhancing user engagement.  
 
-*Screenshot: (Add screenshots of group creation, quiz, and roulette animation)*  
+*Scre
+
+enshot: (Add screenshots of group creation, quiz, and roulette animation)*  
 
 ---
 
