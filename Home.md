@@ -1,4 +1,4 @@
-# Tiebreaker - GitHub Wiki
+# Tiebreaker
 
 ---
 
