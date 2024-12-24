@@ -20,6 +20,7 @@ Whenever you're out with a group of friends, you probably face the problem of no
 Anyone who goes out with friends for dining and experiences the frustration of struggling to decide where to dine.  
 
 *Screenshot: (Add homepage/dashboard screenshot)*  
+![IMG_8102](https://github.com/user-attachments/assets/09094cd2-35cd-4c49-a51a-2ce63bd4eda6|width=100px)
 
 ---
 
