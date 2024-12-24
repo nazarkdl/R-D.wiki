@@ -19,8 +19,9 @@ Whenever you're out with a group of friends, you probably face the problem of no
 **Target Audience:**  
 Anyone who goes out with friends for dining and experiences the frustration of struggling to decide where to dine.  
 
-![IMG_8102](https://github.com/user-attachments/assets/2402ddde-da0e-43c0-bf56-f9ca41878805)
-![IMG_8095](https://github.com/user-attachments/assets/86875b4b-de51-477b-a54c-afc7825561ee)
+![IMG_8102](https://github.com/user-attachments/assets/d187915e-8559-4079-99a8-2693f2a5c95a)
+![IMG_8095](https://github.com/user-attachments/assets/fd0c76bf-00d6-43e7-b717-2066a0fa0cec)
+
 
 ---
 
@@ -43,8 +44,8 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 - Platform: Mobile responsive design, but can also be accessed on desktops.  
 - Browser: Runs exclusively on browsers for now.  
 
-![IMG_8093](https://github.com/user-attachments/assets/f6d8a19b-ac7c-448a-bc53-a6acd88cc93f)
-![IMG_8094](https://github.com/user-attachments/assets/427ccfa5-5306-4fe0-82e1-52b6ef7a6391)
+![IMG_8093](https://github.com/user-attachments/assets/dd980d1b-d950-47f6-8c2a-cdf5befff6ef)
+![IMG_8094](https://github.com/user-attachments/assets/0604d0d4-352c-4d2a-af8a-4ac1cf6be33a)
 
 
 ---
@@ -64,9 +65,12 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 ### Roulette Animation for Results
 - Fun roulette animations display the selected restaurant, enhancing user engagement.  
 
-![IMG_8097](https://github.com/user-attachments/assets/1fdad170-ac8b-4dcb-ad82-f4c050f00501)
-![IMG_8098](https://github.com/user-attachments/assets/91f1736f-1203-4446-bc57-3b3effea6f58)
-![IMG_8105](https://github.com/user-attachments/assets/94cc57b1-9f57-4a4f-9f98-16aede285413)
+![IMG_8097](https://github.com/user-attachments/assets/e95720fe-f820-42cc-b43b-6ca047dae792)
+![IMG_8098](https://github.com/user-attachments/assets/8d198c49-6fe0-4652-8028-95159e6bc803)
+![httpstiebreaker](https://github.com/user-attachments/assets/08d5024c-a844-4c6e-b1ab-39c099524b22)
+![IMG_8105](https://github.com/user-attachments/assets/ae09b38b-0268-4ba1-8dc9-215e2fc068bf)
+![IMG_8104](https://github.com/user-attachments/assets/49124a72-9287-487b-a2d5-4aebc7ac049d)
+![IMG_8101](https://github.com/user-attachments/assets/dbc1ce3e-6826-49a0-9d8b-2eebe06ee40e)
 
 ---
 
@@ -86,8 +90,6 @@ Anyone who goes out with friends for dining and experiences the frustration of s
 3. Complete the preference quiz.  
 4. Wait for the leader to generate the restaurant.  
 5. View the selected restaurant.  
-
-*Screenshot: (Add screenshots of group leader and member flows)*  
 
 ---
 
@@ -135,7 +137,7 @@ We are the Tiebreaker Team, participating in the R&D course at KU Leuven Group T
 - **Ezzi:** Backend Developer  
 - **Jas:** Testing and Extra Functionality  
 
-*Screenshot: (Add team photo)*  
+![GroupPhoto](https://github.com/user-attachments/assets/5691ff46-e51b-4e0f-b1d1-8ce553dbb17c)
 
 ---
 
